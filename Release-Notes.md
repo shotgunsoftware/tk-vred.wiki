@@ -15,7 +15,6 @@ Overall cleanup of the engine code to maintain toolkit standards and make public
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
 * Remove unnecessary code in hooks
 * Add custom exception for errors
-* Improve method for creating apps menu
 * Move common operations from engine to tk_vred/operations.py
 * Implemented dynamic Shotgun menu loading
 * Improved popup notification when loading in multiple files from the Loader
