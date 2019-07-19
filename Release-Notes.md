@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.0
 
 **Whats New:**
-Overall cleanup of the engine code to maintain toolkit standards.
+
+Overall cleanup of the engine code to maintain toolkit standards and make public.
 
 **Feature/Polish:**
 * Make tk-framework-locking an optional dependency
