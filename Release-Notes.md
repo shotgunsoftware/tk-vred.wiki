@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.1
+
+**Fixed bugs**
+
+- Fixed a bug with the plugin in 2020.2. VRED was crashing in the launch step because the engine was starting before the bootstrap process had completed.
+
+- Fixed a bug with Shotgun menu. It was not loading when VRED language was switched to Japanese/Chinese.
+
 # v2.0.0
 
 **Whats New:**
