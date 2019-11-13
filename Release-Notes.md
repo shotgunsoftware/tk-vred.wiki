@@ -3,6 +3,30 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.2
+
+**Fixed Bugs**
+
+- Be sure to create the render folder when setting up the render path and remove the render_path attribute.
+- "Import VRED scene" doesn't have the expected behavior.
+- Publish Menu in VRED is displayed as submenu. 
+- Remove tk-framework-locking from engine dependencies.
+
+**Improvements**
+ 
+- Clean hook to remove unused "Load" action.
+- Improve the way to set render path in VRED.
+- Improve publish workflow for VRED renders.
+- Clean the OSB publish plugin in VRED.
+- Add start_version_control publish plugin to VRED engine.
+- Examine all publish_plugins for VRED.
+- Remove LMV translation in vred publish process.
+- Move the collector logic from tk-config to tk-vred engine.
+- Remove old plugin which is not used anymore (replaced by vred_publish_file_osb.py).
+- Get the render path in a more cleaner way and move the template logic to the method which set the render path.
+- Clean hook to remove unused actions in tk-multi-loader2 app.
+- Add new hook to deal with VRED actions in Shotgun Panel.
+
 # v2.0.1
 
 **Fixed bugs**
