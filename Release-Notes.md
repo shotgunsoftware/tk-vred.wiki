@@ -3,6 +3,27 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.3
+
+Improve Scene Breakdown behavior to respect the existing scene
+
+**Important Notes:**
+
+- Adding LMV will require a new framework tk-framework-lmv.
+- Creating a 3D Version from VRED will now use the `sg_uploaded_movie` field. If you are using the legacy 3D - viewer you will need to modify the field name to continue using it.  
+- Upgrading to this engine version will require tk-core version of at least 19.3.
+
+
+**Improvements**
+
+- Add VRED Publish hook that creates a Version that can be 3D or 2D with a boolean flag.
+
+
+**Fixed Bugs**
+
+- Respect VRED Grouping during Scene Breakdown update.
+- Remove recursive transformation in scene_operations.py during Scene Breakdown Update.
+
 # v2.0.2
 
 **Fixed Bugs**
