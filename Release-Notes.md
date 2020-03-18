@@ -7,12 +7,12 @@ questions about a particular release, don't hesitate to contact our support team
 
 **Fixed Bugs**
 
--Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
--Fixed a bug when VRED is launched into a Task context via bootstrapping.
+* Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
+* Fixed a bug when VRED is launched into a Task context via bootstrapping.
 
 **Improvement**
 
--Added `launch_at_startup` for tk-multi-workfiles2 in VRED.
+* Added `launch_at_startup` for tk-multi-workfiles2 in VRED.
 
 
 
