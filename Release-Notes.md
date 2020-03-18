@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.4
+
+**Fixed Bugs**
+
+-Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
+-Fixed a bug when VRED is launched into a Task context via bootstrapping.
+
+**Improvement**
+-Added `launch_at_startup` for tk-multi-workfiles2 in VRED.
+
+
+
 # v2.0.3
 
 Improve Scene Breakdown behavior to respect the existing scene
