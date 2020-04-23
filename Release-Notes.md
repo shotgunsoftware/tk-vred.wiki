@@ -5,6 +5,8 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.0.4
 
+Official Support for VRED 2021 and Python 3
+
 **Fixed Bugs**
 
 * Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
