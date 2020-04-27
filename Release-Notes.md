@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.5
+
+**Fixed Bugs**
+* [SHOT-3340] Fixed having two Load items in the Shotgun menu for VRED
+* [SHOT-3351] Fixed the "reload engine and apps" function in VRED
+
+**Improvements**
+* [SHOT-3297] Launch Shotgun Panel on Startup of Alias and VRED in Basic Config
+* [SHOT-2423] Dock the Shotgun Panel in VRED
+* [SHOT-3314] Small improvements to prevent VRED from crashing on closing
+
 # v2.0.4
 
 Official Support for VRED 2021 and Python 3
