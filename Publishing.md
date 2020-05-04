@@ -2,11 +2,11 @@ NOTE: This document will cover the specifics to VRED, (above and beyond the defa
 For all Publisher related content, see the [official docs](https://developer.shotgunsoftware.com/tk-multi-publish2/).
 
 # Publishing Renders
-If your VRED file is already saved into Shotgun, you will notice in the VRED Render Settings, the default "Filename" will point into a SG managed directory. Renders will be stored in a folder based on your version of the file increment. This means everytime you save the file with Shotgun a new increment is made. 
+If your VRED file is already saved into Shotgun, you will notice in the VRED Render Settings, the default "Filename" will point into a Shotgun managed directory. Renders will be stored in a folder based on the version number in your file name. Every time you save the file with Shotgun a new increment is made, and any existing renders will be associated with previous file versions, until you generate a new render.  
 
 ![image](https://user-images.githubusercontent.com/17154745/81011762-7a4d2900-8e26-11ea-8eea-dbba52cf360f.png)
 
-If you render images or an image sequences to this path. When its time to Publish the VRED file, you will have the option to Publish the Render as well. By liking on the VRED Render object you can also leave a description specifically for this render.
+When its time to Publish the VRED file, if there are rendered images or image sequences in this path, Shotgun will give you the option to Publish the renders as well. By clicking on the VRED Render object you can also leave a description specifically for this render. This is useful if these rendered images are going to another department or user. 
 
 ![image](https://user-images.githubusercontent.com/17154745/81014561-111be480-8e2b-11ea-8b04-c1108d934602.png)
 
