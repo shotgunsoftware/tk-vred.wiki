@@ -12,6 +12,6 @@ If you render images or an image sequences to this path. When its time to Publis
 
 
 # Publishing VRED Geometry
-If you have created Geometry from VRED that you may want to re-use later you can also select VRED geometry components during the Publish process to publish to Shotgun.
+You can Publish VRED geometry (living at the root level) to Shotgun. If you want to re-use geometry later, select these components during the Publish process to publish to Shotgun along with your VRED scene.
 
 ![image](https://user-images.githubusercontent.com/17154745/81014913-bd5dcb00-8e2b-11ea-87e3-bc3d17b93ed9.png)
