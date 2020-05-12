@@ -22,7 +22,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.4
 
 **Official Support for VRED 2021 and Python 3.**
-**Requires at least [tk-multi-publish2 v2.5.2](https://github.com/shotgunsoftware/tk-multi-publish2/releases)**
+**Requires at least [tk-multi-publish2 v2.5.0](https://github.com/shotgunsoftware/tk-multi-publish2/releases)**
 
 **Fixed Bugs**
 
