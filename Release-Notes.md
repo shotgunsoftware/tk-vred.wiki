@@ -9,7 +9,7 @@ Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and additio
 
 **Fixed Bugs**
 * [SHOT-3423] - VRED Shotgun Panel & Python Console now has the "Shotgun" name in the tab title
-* [SHOT-3502] - Shotgun will now prompt the user to save when there are unsaved changes when opening or creating a new VRED file
+* [SHOT-3502] - Shotgun will now prompt the user to save when there are unsaved changes when opening or creating a new VRED file. Dependent on tk-multi-workfiles2 v0.12.4
 
 **Improvements**
 
