@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.7
+
+Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and addition of "Review with VRED" high quality review workflow.
+
+**Fixed Bugs**
+* [SHOT-3423] - VRED Shotgun Panel & Python Console now has the "Shotgun" name in the tab title
+* [SHOT-3502] - Shotgun will now prompt the user to save when there are unsaved changes when opening or creating a new VRED file
+
+**Improvements**
+
+* [SHOT-3345] - Show a warning that this version of VRED isn't fully tested with Shotgun
+* [SHOT-3543] - Shotgun now has a Toolkit Action for "Review in VRED" to review VRED scenes with VRED Presenter. [Read the official documentation here](https://github.com/shotgunsoftware/tk-shotgun-launchvredreview/wiki/Documentation)
+* [SHOT-3542] - Support Launching VRED Presenter in tk-vred in startup.py
+* [SHOT-3445] - The VRED Plugin now shows information about the Shotgun integration
+* [SHOT-3508] - Support for PySide2 v5.15
+
 # v2.0.6
 
 **Improvement**
