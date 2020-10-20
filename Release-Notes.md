@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.8
+
+**Fixed Bugs**
+* [SHOT-3580] - VRED processes not dying after exiting when launched via Shotgun
+* [SHOT-3591] - VRED launchers not found by Shotgun Desktop on certain versions of Windows
+* [SHOT-3610] - VRED v2020.x versions not properly loading Shotgun engine
+
+
 # v2.0.7
 
 Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and addition of "Review with VRED" high quality review workflow.
