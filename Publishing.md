@@ -1,6 +1,10 @@
 NOTE: This document will cover the specifics to VRED, (above and beyond the default Publisher)
 For all Publisher related content, see the [official docs](https://developer.shotgunsoftware.com/tk-multi-publish2/).
 
+# Publishing VRED Scene
+
+# Creating a Version
+
 # Publishing Renders
 If your VRED file is already saved into Shotgun, you will notice the VRED Render Settings (the "Filename") will point into a Shotgun managed directory. Renders will be stored in a folder based on the version number in your file name. Every time you save the file with Shotgun a new increment is made, and any existing renders will be associated with previous file versions, until you generate a new render.  
 
