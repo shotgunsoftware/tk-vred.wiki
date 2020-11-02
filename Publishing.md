@@ -2,11 +2,13 @@ NOTE: This document will cover the specifics to VRED, (above and beyond the defa
 For all Publisher related content, see the [official docs](https://developer.shotgunsoftware.com/tk-multi-publish2/).
 
 # Publishing VRED Scene
-Create a Published File in Shotgun that links the local VRED file.
+Create a Published File in Shotgun that links the local VRED file.  
+
 <img width="800" alt="Publish to Shotgun" src="https://user-images.githubusercontent.com/17154745/97917919-3da1b200-1d23-11eb-93a7-a9b935f0ee98.png">
 
 # Creating a Version
-Create a 2D Version, a visual representation or image of your VRED scene, linked to the Published File.
+Create a 2D Version, a visual representation or image of your VRED scene, linked to the Published File.  
+
 <img width="800" alt="Create 2D Version Shotgun" src="https://user-images.githubusercontent.com/17154745/97917859-25319780-1d23-11eb-9dba-a5757af62412.png">
 
 # Publishing Renders
