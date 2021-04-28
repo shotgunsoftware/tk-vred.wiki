@@ -3,6 +3,24 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.9
+
+**Fixed Bugs**
+* [SHOT-3618] - VRED Shotgun menu still remains even if the engine failed to reload.
+* [SHOT-3673] - "Couldn't get reference node" error after first update with Scene Breakdown2 in VRED.
+
+**Improvements**
+* [SHOT-3742] - VRED 2022 support for tk-vred engine.
+* [SHOT-3485] - Added action to "Create Smart Ref" from vpb file in VRED Load.
+* [SHOT-3608] - VRED presenter review workflow: have SG panel focused on version selected.
+* [SHOT-3662] - Added support for Smart Reference in VRED Scene Breakdown.
+* [SHOT-3663] - Aligned VRED Scene Breakdown with VRED Reference Editor behavior.
+* [SHOT-3665] - Added the "Create Smart Reference" option to SG Panel.
+* [SHOT-3666] - Added the "Import sceneplate" action to SG Panel.
+* [SHOT-3700] - Removed File Format in Version Name to reduce confusion.
+* [SHOT-3559] - Disabled the Close Button on Shotgun Panel.
+
+
 # v2.0.8
 
 **Fixed Bugs**
