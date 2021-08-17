@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.1
 
 **Fixed Bugs**
-* [SHOT-3836] - Fixed and issue with VRED Design not bootstrapping.
+* [SHOT-3836] - Fixed an issue with VRED Design not bootstrapping.
 * [SHOT-3769] - Fixed issues related to the rebranding of Shotgun to ShotGrid.
 
 **Improvements**
