@@ -5,7 +5,9 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.1.2
 
-Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+**Improvements**
+* Added ability to launch the _Import Options Dialog_ when using the ShotGrid Loader in VRED2022.1 and later
+* Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
 
 # v2.1.1
 
