@@ -7,6 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 **Improvements**
 * Added the ability to choose either a 2D or 3D Version for the Upload Version for Review Publish Plugin
+* Improved the workflow when a file is saved outside of a valid template and then a Publish is performed
 * Improved docking behaviour for launch_at_startup with multiple SG Apps
 
 **Fixed Bugs**
