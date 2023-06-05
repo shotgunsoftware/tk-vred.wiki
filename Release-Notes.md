@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.6
+**2023-June-05**
+
+## What's Changed
+* VRED Presenter is not showing the panel
+* VRED "Begin file versioning" publish plugin fails in the accept() method
+* Can not publish from VRED with basic config
+
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-vred/compare/v2.1.5...v2.1.6
+
 # v2.1.5
 **2022-Oct-24**
 
