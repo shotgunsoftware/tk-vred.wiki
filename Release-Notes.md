@@ -11,26 +11,20 @@ questions about a particular release, don't hesitate to contact our support team
 # v3.0.0
 **2023-Jul-06**
 
-## What's Changed
 * Support Qt6/PySide6 for VRED 2024
-
-**Full Changelog**: https://github.com/shotgunsoftware/tk-vred/compare/v2.1.6...v3.0.0
 
 # v2.1.6
 **2023-June-05**
 
-## What's Changed
+**Details**
 * VRED Presenter is not showing the panel
 * VRED "Begin file versioning" publish plugin fails in the accept() method
 * Can not publish from VRED with basic config
 
-
-**Full Changelog**: https://github.com/shotgunsoftware/tk-vred/compare/v2.1.5...v2.1.6
-
 # v2.1.5
 **2022-Oct-24**
 
-**Improvements**
+**Details**
 * Ability to run the tk-vred Engine in batch mode to support background publishing workflows
 * Toolkit app dockable UI enhancements
 * Initial release of tk-multi-data-validation support
@@ -41,27 +35,23 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.1.3
 
-**Improvements**
+**Details**
 * Added the ability to choose either a 2D or 3D Version for the Upload Version for Review Publish Plugin
 * Improved the workflow when a file is saved outside of a valid template and then a Publish is performed
 * Improved docking behaviour for launch_at_startup with multiple SG Apps
-
-**Fixed Bugs**
-* The menu_favourites were not refreshing as expected
+* Bug fix for menu_favourites were not refreshing as expected
 
 # v2.1.2
 
-**Improvements**
+**Details**
 * Added ability to launch the _Import Options Dialog_ when using the ShotGrid Loader in VRED2022.1 and later
 * Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
 
 # v2.1.1
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3836] - Fixed an issue with VRED Design not bootstrapping.
 * [SHOT-3769] - Fixed issues related to the rebranding of Shotgun to ShotGrid.
-
-**Improvements**
 * [SHOT-3759] - Added an extra digit to VRED releases shown in desktop.
 
 # v2.1.0
@@ -70,17 +60,15 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.0.10
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3754] - Opening the shotgun panel for the second time crashes VRED.
 * [SHOT-3758] - SG Panel actions are missing.
 
 # v2.0.9
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3618] - VRED Shotgun menu still remains even if the engine failed to reload.
 * [SHOT-3673] - "Couldn't get reference node" error after first update with Scene Breakdown2 in VRED.
-
-**Improvements**
 * [SHOT-3742] - VRED 2022 support for tk-vred engine.
 * [SHOT-3485] - Added action to "Create Smart Ref" from vpb file in VRED Load.
 * [SHOT-3608] - VRED presenter review workflow: have SG panel focused on version selected.
@@ -94,7 +82,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.0.8
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3580] - VRED processes not dying after exiting when launched via Shotgun
 * [SHOT-3591] - VRED launchers not found by Shotgun Desktop on certain versions of Windows
 * [SHOT-3610] - VRED v2020.x versions not properly loading Shotgun engine
@@ -104,12 +92,9 @@ questions about a particular release, don't hesitate to contact our support team
 
 Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and addition of "Review with VRED" high quality review workflow.
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3423] - VRED Shotgun Panel & Python Console now has the "Shotgun" name in the tab title
 * [SHOT-3502] - Shotgun will now prompt the user to save when there are unsaved changes when opening or creating a new VRED file. Dependent on tk-multi-workfiles2 v0.12.4
-
-**Improvements**
-
 * [SHOT-3345] - Show a warning that this version of VRED isn't fully tested with Shotgun
 * [SHOT-3543] - Shotgun now has a Toolkit Action for "Review in VRED" to review VRED scenes with VRED Presenter. [Read the official documentation here](https://github.com/shotgunsoftware/tk-shotgun-launchvredreview/wiki/Documentation)
 * [SHOT-3542] - Support Launching VRED Presenter in tk-vred in startup.py
@@ -118,16 +103,14 @@ Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and additio
 
 # v2.0.6
 
-**Improvement**
+**Details**
 * [SHOT-3349] The Scene Breakdown will no longer remove VRED clones when updating published files
 
 # v2.0.5
 
-**Fixed Bugs**
+**Details**
 * [SHOT-3340] Fixed having two Load items in the Shotgun menu for VRED
 * [SHOT-3351] Fixed the "reload engine and apps" function in VRED
-
-**Improvements**
 * [SHOT-3297] Launch Shotgun Panel on Startup of Alias and VRED in Basic Config
 * [SHOT-2423] Dock the Shotgun Panel in VRED
 * [SHOT-3314] Small improvements to prevent VRED from crashing on closing
@@ -137,7 +120,6 @@ Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and additio
 **Official Support for VRED 2021 and Python 3.**
 **Requires at least [tk-multi-publish2 v2.5.0](https://github.com/shotgunsoftware/tk-multi-publish2/releases)**
 
-**Fixed Bugs**
 
 * Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
 * Fixed a bug when VRED is launched into a Task context via bootstrapping.
@@ -171,15 +153,10 @@ Improve Scene Breakdown behavior to respect the existing scene
 
 # v2.0.2
 
-**Fixed Bugs**
-
 - Be sure to create the render folder when setting up the render path and remove the render_path attribute.
 - "Import VRED scene" doesn't have the expected behavior.
 - Publish Menu in VRED is displayed as submenu. 
 - Remove tk-framework-locking from engine dependencies.
-
-**Improvements**
- 
 - Clean hook to remove unused "Load" action.
 - Improve the way to set render path in VRED.
 - Improve publish workflow for VRED renders.
@@ -195,19 +172,15 @@ Improve Scene Breakdown behavior to respect the existing scene
 
 # v2.0.1
 
-**Fixed bugs**
-
-- Fixed a bug with the plugin in 2020.2. VRED was crashing in the launch step because the engine was starting before the bootstrap process had completed.
-
-- Fixed a bug with Shotgun menu. It was not loading when VRED language was switched to Japanese/Chinese.
+**Details**
+* Fixed a bug with the plugin in 2020.2. VRED was crashing in the launch step because the engine was starting before the bootstrap process had completed.
+* Fixed a bug with Shotgun menu. It was not loading when VRED language was switched to Japanese/Chinese.
 
 # v2.0.0
 
-**Whats New:**
-
 Overall cleanup of the engine code to maintain toolkit standards and make public.
 
-**Feature/Polish:**
+**Details**
 * Make tk-framework-locking an optional dependency
 * Removed the about app and created software_credits files in each app/engine/framework repo
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
@@ -223,14 +196,9 @@ Overall cleanup of the engine code to maintain toolkit standards and make public
 * Replace product token with code_name token
 * Add sg_uploaded_movie for each Version from Publisher via VRED
 * Remove hard coded path for VRED to access LMV translator
-
-**Fixed Bugs:**
-
-Fixed a bug where if you created a scene from a CustomEntity, the Shotgun components would not load correctly. 
-
-
-
+* Fixed a bug where if you created a scene from a CustomEntity, the Shotgun components would not load correctly. 
 
 # v1.0.1
+
 First release of VRED engine.
 
