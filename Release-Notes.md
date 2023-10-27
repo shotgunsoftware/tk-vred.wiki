@@ -120,34 +120,22 @@ Refactor of tk-vred engine structure, support for Qt & PySide2 v5.15 and additio
 **Official Support for VRED 2021 and Python 3.**
 **Requires at least [tk-multi-publish2 v2.5.0](https://github.com/shotgunsoftware/tk-multi-publish2/releases)**
 
-
+**Details**
 * Added support for the existing VRED_SCRIPT_PLUGINS environment variable if it is set.
 * Fixed a bug when VRED is launched into a Task context via bootstrapping.
-
-**Improvement**
-
 * Added `launch_at_startup` for tk-multi-workfiles2 in VRED.
-
-
 
 # v2.0.3
 
 Improve Scene Breakdown behavior to respect the existing scene
 
-**Important Notes:**
-
+**Details**
 - Adding LMV will require a new framework tk-framework-lmv.
 - Creating a 3D Version from VRED will now use the `sg_uploaded_movie` field. If you are using the legacy 3D - viewer you will need to modify the field name to continue using it.  
 - Upgrading to this engine version will require tk-core version of at least 19.3.
 
-
-**Improvements**
-
+**Details**
 - Add VRED Publish hook that creates a Version that can be 3D or 2D with a boolean flag.
-
-
-**Fixed Bugs**
-
 - Respect VRED Grouping during Scene Breakdown update.
 - Remove recursive transformation in scene_operations.py during Scene Breakdown Update.
 
