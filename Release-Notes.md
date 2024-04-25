@@ -7,6 +7,10 @@ questions about a particular release, don't hesitate to contact our support team
 **2024-Apr-16**
 
 Add custom actions to VRED Breakdown2 and bug fix.
+# v3.2.0
+**2024-Apr-16**
+
+Add custom actions to VRED Breakdown2 and bug fix.
 
 # v3.1.1
 **2024-Mar-26**
