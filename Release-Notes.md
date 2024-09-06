@@ -3,6 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v3.4.1
+2024-Sep-6
+
+Bug fixes and update minimum supported VRED version
+
+**Details**
+
+* Fix breakdown hook
+* Ensure panel app is visible on open
+* Run mogrify to strip the problematic profiles
+* Show progress dialog when importing files async
+* Update min supported logic to avoid dialog pop up
+
 # v3.4.0
 2024-Jun-20
 
