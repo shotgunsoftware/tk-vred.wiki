@@ -3,6 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v3.5.0
+2025-Mar-07
+
+Improvements, bug fixes, new developer docs
+
+**Details**
+
+* New Loader2 action to import environments
+* Update FPT Desktop find VRED software routine for Windows 11
+* Fix FPT Panel Create Smart Reference action
+* Remove Python 2 support
+* New developer docs https://developers.shotgridsoftware.com/tk-vred/
+
 # v3.4.1
 2024-Sep-6
 
